@@ -13,7 +13,7 @@ Tujuan utamanya simpel: Menjadi asisten 24/7 yang siap jawab semua pertanyaan se
 ## 📸 Sneak Peek
 
 <p align="center">
-  <img src="./screenshots/Home.jpg" width="45%" alt="Main Landing Page" />
+  <img src="./screenshots/Home.jpg" width="45%" alt="Main Landing Page" /><br>
   <img src="./screenshots/Chatbot.jpg" width="45%" alt="Skye Assistant in Action" />
 </p>
 
@@ -28,18 +28,6 @@ Tujuan utamanya simpel: Menjadi asisten 24/7 yang siap jawab semua pertanyaan se
 * **Security:** Dotenv untuk proteksi API Key.
 
 ---
-
-## 📂 Inside the Repo
-Biar nggak pusing, ini peta jalannya sesuai struktur folder:
-root
-├── public/
-│   ├── index.html    # landing page
-│   ├── script.js     # Logika chat & toggle widget (Frontend)
-│   └── style.css     # Styling asisten biar makin cakep
-├── .env              # Tempat simpan API Key
-├── index.js          # Backend server (Server-side logic)
-├── package.json      # Daftar "belanjaan" library Node.js
-└── README.md         # Dokumentasi yang lagi kamu baca ini
 
 <p align="center">
   <b>Final Project Hacktiv8</b><br>
